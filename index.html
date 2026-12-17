@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17634f"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><title>매일 15분 법무사</title><style>body{font:16px/1.7 system-ui,sans-serif;background:#f1f5f4;color:#18332e;margin:0}main{max-width:680px;margin:32px auto;padding:20px}section{background:white;border:1px solid #dce5e2;border-radius:18px;padding:24px;margin:16px 0}h1{font-size:30px;margin:0}small{color:#526c65}button,select{font:inherit;padding:12px 16px;border:1px solid #b8cbc4;border-radius:10px;background:white;color:#18332e;cursor:pointer;margin:4px 2px}button.primary{background:#17634f;color:white;border:0}button:disabled{opacity:.6;cursor:default}.option{display:block;width:100%;text-align:left;margin:8px 0}.good{background:#e1f4e8}.bad{background:#fbe9e5}progress{width:100%;accent-color:#17634f}a{color:#17634f}#feedback{margin:16px 0}details{margin-top:15px}textarea{width:100%;box-sizing:border-box} .restore{display:inline-block;padding:8px;font-size:14px}.restore input{max-width:190px}button{min-height:44px}main{margin:0 auto}section{box-shadow:0 3px 16px #18332e08}@media(max-width:480px){main{padding:14px}section{padding:16px}h1{font-size:26px}} input{font:inherit;padding:12px;border:1px solid #b8cbc4;border-radius:8px;width:100%;box-sizing:border-box;margin:5px 0} [hidden]{display:none!important} .error{color:#a12626} .muted{color:#526c65} .menu{display:grid;grid-template-columns:1fr 1fr;gap:8px}.menu button{margin:0;text-align:left}.reading p{white-space:pre-wrap;overflow-wrap:anywhere}.reading h3{font-size:17px;margin:22px 0 4px}.reading p{margin:0 0 12px}.lessonlist button{width:100%;text-align:left}.todaybox{background:#eaf3ef;padding:16px;border-radius:12px;margin:12px 0}.notice{padding:12px;background:#fff4e3;border-radius:8px}.success{color:#17634f}select{max-width:100%}h2{font-size:23px;overflow-wrap:anywhere}@media(max-width:380px){.menu{grid-template-columns:1fr}} .case-panel{border:1px solid #dce5e2;background:#f5faf8;border-radius:14px;padding:16px;margin:20px 0}.case-panel h3{margin:0 0 10px}.case-panel textarea{font:inherit;min-height:136px;border:1px solid #b8cbc4;border-radius:10px;padding:12px;resize:vertical;background:white;color:inherit}.case-panel summary{cursor:pointer;font-weight:600;color:#17634f;padding:8px 0}.case-panel p,.case-panel li{white-space:pre-wrap;overflow-wrap:anywhere}.case-panel label{display:block;font-weight:600;margin-top:12px}.case-panel .checklist label{font-weight:400;display:flex;align-items:flex-start;gap:8px;margin:8px 0}.case-panel input[type=checkbox]{width:auto;flex-shrink:0;margin-top:7px}.case-panel .notice{font-size:14px}.case-panel a{overflow-wrap:anywhere}</style></head><body><main><h1>매일 15분, 법무사</h1><p>개인 학습실 · 나의 법률 기본서 · v4.1</p><p id="status" role="status"></p><section id="login"><h2>로그인</h2><form id="loginform"><label>이메일<input id="email" type="email" autocomplete="username" required></label><label>비밀번호<input id="pw" type="password" autocomplete="current-password" required></label><button class="primary">로그인</button></form></section><div id="app" hidden><section><div id="stats"></div><div class="todaybox" id="todaybox"></div><div class="menu"><button class="primary" id="todayread">오늘의 공부</button><button id="todayquiz">오늘의 퀴즈</button><button id="library">나의 법률 기본서</button><button id="selectedread">선택 회차 상세 학습</button><button id="todaycase">2차 대비 선택 학습 · 3~5분</button></div><hr><label>학습 회차 <select id="day"></select></label><br><button class="primary" data-mode="day">회차별 학습</button><button data-mode="all">누적 복습</button><button data-mode="wrong">오답 복습</button><button data-mode="due">오늘의 주기 복습</button><button id="reload">새 자료 불러오기</button><button id="logout">로그아웃</button></section><section id="quiz" hidden></section><section><h3>최근 학습 기록</h3><div id="history"></div></section></div><small>자체 제작 문제 · 법조문은 국가법령정보센터에서 확인</small></main><script type="module">
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17634f"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><title>매일 15분 법무사</title><style>body{font:16px/1.7 system-ui,sans-serif;background:#f1f5f4;color:#18332e;margin:0}main{max-width:680px;margin:32px auto;padding:20px}section{background:white;border:1px solid #dce5e2;border-radius:18px;padding:24px;margin:16px 0}h1{font-size:30px;margin:0}small{color:#526c65}button,select{font:inherit;padding:12px 16px;border:1px solid #b8cbc4;border-radius:10px;background:white;color:#18332e;cursor:pointer;margin:4px 2px}button.primary{background:#17634f;color:white;border:0}button:disabled{opacity:.6;cursor:default}.option{display:block;width:100%;text-align:left;margin:8px 0}.good{background:#e1f4e8}.bad{background:#fbe9e5}progress{width:100%;accent-color:#17634f}a{color:#17634f}#feedback{margin:16px 0}details{margin-top:15px}textarea{width:100%;box-sizing:border-box} .restore{display:inline-block;padding:8px;font-size:14px}.restore input{max-width:190px}button{min-height:44px}main{margin:0 auto}section{box-shadow:0 3px 16px #18332e08}@media(max-width:480px){main{padding:14px}section{padding:16px}h1{font-size:26px}} input{font:inherit;padding:12px;border:1px solid #b8cbc4;border-radius:8px;width:100%;box-sizing:border-box;margin:5px 0} [hidden]{display:none!important} .error{color:#a12626} .muted{color:#526c65} .menu{display:grid;grid-template-columns:1fr 1fr;gap:8px}.menu button{margin:0;text-align:left}.reading p{white-space:pre-wrap;overflow-wrap:anywhere}.reading h3{font-size:17px;margin:22px 0 4px}.reading p{margin:0 0 12px}.lessonlist button{width:100%;text-align:left}.todaybox{background:#eaf3ef;padding:16px;border-radius:12px;margin:12px 0}.notice{padding:12px;background:#fff4e3;border-radius:8px}.success{color:#17634f}select{max-width:100%}h2{font-size:23px;overflow-wrap:anywhere}@media(max-width:380px){.menu{grid-template-columns:1fr}} .case-panel{border:1px solid #dce5e2;background:#f5faf8;border-radius:14px;padding:16px;margin:20px 0}.case-panel h3{margin:0 0 10px}.case-panel textarea{font:inherit;min-height:136px;border:1px solid #b8cbc4;border-radius:10px;padding:12px;resize:vertical;background:white;color:inherit}.case-panel summary{cursor:pointer;font-weight:600;color:#17634f;padding:8px 0}.case-panel p,.case-panel li{white-space:pre-wrap;overflow-wrap:anywhere}.case-panel label{display:block;font-weight:600;margin-top:12px}.case-panel .checklist label{font-weight:400;display:flex;align-items:flex-start;gap:8px;margin:8px 0}.case-panel input[type=checkbox]{width:auto;flex-shrink:0;margin-top:7px}.case-panel .notice{font-size:14px}.case-panel a{overflow-wrap:anywhere}</style></head><body><main><h1>매일 15분, 법무사</h1><p>개인 학습실 · 나의 법률 기본서 · v4.2</p><p id="status" role="status"></p><section id="login"><h2>로그인</h2><form id="loginform"><label>이메일<input id="email" type="email" autocomplete="username" required></label><label>비밀번호<input id="pw" type="password" autocomplete="current-password" required></label><button class="primary">로그인</button></form></section><div id="app" hidden><section><div id="stats"></div><div class="todaybox" id="todaybox"></div><div class="menu"><button class="primary" id="todayread">오늘의 공부</button><button id="todayquiz">오늘의 퀴즈</button><button id="library">나의 법률 기본서</button><button id="selectedread">선택 회차 상세 학습</button><button id="todaycase">2차 대비 선택 학습 · 3~5분</button></div><hr><label>학습 회차 <select id="day"></select></label><br><button class="primary" data-mode="day">회차별 학습</button><button data-mode="all">누적 복습</button><button data-mode="wrong">오답 복습</button><button data-mode="due">오늘의 주기 복습</button><button id="reload">새 자료 불러오기</button><button id="logout">로그아웃</button></section><section id="quiz" hidden></section><section><h3>최근 학습 기록</h3><div id="history"></div></section></div><small>자체 제작 문제 · 법조문은 국가법령정보센터에서 확인</small></main><script type="module">
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 const db=createClient('https://hnaorvhkwnqyltrfsinu.supabase.co','sb_publishable_CsOIyd56NUR4DpoEjCIpmg_kHDYjvxd');
 const $=id=>document.getElementById(id); let user,lessons=[],questions=[],records=[],wrongs=[],reviews=[],pool=[],i=0,score=0,answers=[],mode='',dueRows=[],busy=false,activeQuiz=false,loading=null,requestId=null,pendingSave=null;
@@ -12,7 +12,7 @@ $('logout').onclick=async()=>{if(busy||pendingSave){msg('학습 기록 저장을
 function lesson(id){return lessons.find(l=>l.id===id)}function shuffle(a){const b=[...a];for(let j=b.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[b[j],b[k]]=[b[k],b[j]]}return b}
 function latest(){return lessons.filter(l=>l.study_date<=today()).at(-1)}
 
-// Optional written case study. No database writes or quiz score changes.
+// Optional written case study. Separate answer sync; no quiz score changes.
 const CASE_START='[2차 대비 시작]',CASE_END='[2차 대비 끝]';
 const CASE_FIELDS=['사실관계','질문','힌트','예시 답안','자기점검','공식 근거'];
 function parseCase(content){
@@ -64,17 +64,102 @@ function showCase(l){
   const hint=el('details','',panel);el('summary','힌트 보기',hint);el('p',d['힌트'],hint);
   const label=el('label','나의 답안 (2~4문장)',panel);
   const draft=el('textarea','',label);draft.placeholder='쟁점 → 법률 근거 → 사안 적용 → 결론';
-  const status=el('p','이 기기에만 저장됩니다. 다른 기기와 동기화되지 않습니다.',panel);status.className='muted';
+  const status=el('p','서버 답안 확인 중…',panel);status.className='muted';
   status.setAttribute('role','status');
-  const key=caseKey(l);
-  try{draft.value=localStorage.getItem(key)||'';}catch(e){status.textContent='이 기기에서 임시 저장을 사용할 수 없습니다.'}
-  function saveDraft(){
-   try{localStorage.setItem(key,draft.value);status.textContent='이 기기에 답안 저장 완료 · 기기 간 동기화되지 않습니다.';status.className='success';}
-   catch(e){status.textContent='답안을 저장하지 못했습니다. 필요한 경우 답안을 복사해 보관해 주세요.';status.className='error';}
+  const key=caseKey(l), metaKey=key+':cloud-v42', backupKey=key+':backup-v42';
+  const uid=user.id, lid=l.id, columns='answer_text,revision,updated_at';
+  let local=null, base=null, cloud=null, ready=false, running=false, conflict=false;
+  let localOK=true;
+  try{local=localStorage.getItem(key);base=JSON.parse(localStorage.getItem(metaKey)||'null');}catch(e){base=null;localOK=false;}
+  draft.value=local??'';
+  function note(text,kind='muted'){status.textContent=text;status.className=kind;}
+  function persist(){local=draft.value;try{localStorage.setItem(key,local);localOK=true;}catch(e){localOK=false;}return localOK;}
+  function persistBase(row){base=row?{revision:row.revision,text:row.answer_text}:null;try{localStorage.setItem(metaKey,JSON.stringify(base));return true;}catch(e){return false;}}
+  function backup(text){try{localStorage.setItem(backupKey,text);restoreBtn.hidden=false;return true;}catch(e){return false;}}
+  function sameBase(row){return !!(row&&base&&String(row.revision)===String(base.revision)&&row.answer_text===base.text);}
+  function hasLocalChanges(){return local!==null&&(!base||local!==base.text);}
+  const buttons=el('div','',panel);
+  const saveBtn=btn('답안 저장 · 동기화',saveToCloud,buttons);saveBtn.className='primary';
+  const reloadBtn=btn('서버 답안 다시 확인',refreshCloud,buttons);
+  btn('답안 복사',async()=>{try{await navigator.clipboard.writeText(draft.value);note('답안을 복사했습니다.','success');}catch(e){draft.focus();draft.select();note('답안이 선택되었습니다. 기기의 복사 기능을 사용해 주세요.');}},buttons);
+  const restoreBtn=btn('이전 답안 백업 복원',()=>{
+   if(running)return;
+   try{const prev=localStorage.getItem(backupKey);if(prev===null)return;if(!confirm('백업 답안을 입력창에 불러올까요? 서버 답안은 변경되지 않습니다.'))return;
+    if(!backup(draft.value)){note('백업 저장 실패: 답안을 복사해 보관해 주세요.','error');return;}draft.value=prev;persist();showState();
+   }catch(e){note('백업을 읽을 수 없습니다.','error');}
+  },buttons);
+  restoreBtn.hidden=true;try{restoreBtn.hidden=localStorage.getItem(backupKey)===null;}catch(e){}
+  const collision=el('div','',panel);collision.className='notice';collision.hidden=true;
+  el('h3','다른 기기의 답안과 다릅니다',collision);
+  el('p','입력창의 답안은 보존됩니다. 아래 서버 답안과 비교한 뒤 사용할 답안을 선택하세요.',collision);
+  const serverText=el('p','',collision);
+  const useServer=btn('서버 답안 사용',()=>{
+   if(!cloud||running||!conflict)return;
+   if(!confirm('현재 입력창의 답안을 이 기기의 백업에 남기고 서버 답안을 불러올까요?'))return;
+   if(!backup(draft.value)){note('백업할 수 없습니다. 현재 답안을 먼저 복사해 주세요.','error');return;}
+   adopt(cloud);
+  },collision);
+  const useLocal=btn('내 답안으로 서버 갱신',()=>{
+   if(running||!conflict||!cloud)return;
+   if(!confirm('서버에 저장된 답안을 현재 입력창의 답안으로 변경할까요? 기존 서버 답안은 이 기기에 백업합니다.'))return;
+   if(!backup(cloud.answer_text)){note('서버 답안을 백업할 수 없어 변경하지 않았습니다.','error');return;}
+   saveToCloud(true);
+  },collision);
+  // A draft is kept locally on every edit, but the server is only changed by an explicit save.
+  draft.addEventListener('input',()=>{persist();showState();});
+  function setBusy(value){
+   running=value;draft.disabled=value;saveBtn.disabled=value||conflict||!ready;
+   reloadBtn.disabled=value;useServer.disabled=value;useLocal.disabled=value;restoreBtn.disabled=value;
   }
-  draft.addEventListener('input',saveDraft);
-  btn('답안 저장',saveDraft,panel);
-  btn('답안 복사',async()=>{try{await navigator.clipboard.writeText(draft.value);status.textContent='답안을 복사했습니다.';status.className='success';}catch(e){draft.focus();draft.select();status.textContent='답안이 선택되었습니다. 기기의 복사 기능을 사용해 주세요.';status.className='muted';}},panel);
+  function showState(){
+   if(running)return;
+   if(!ready){conflict=false;collision.hidden=true;saveBtn.disabled=true;note(localOK?'기기에 임시 저장됨 · 서버 확인 후 동기화할 수 있습니다.':'이 기기에 임시 저장할 수 없습니다. 답안을 복사해 보관해 주세요.','error');return;}
+   conflict=!!(cloud&&local!==null&&draft.value!==cloud.answer_text&&hasLocalChanges()&&!sameBase(cloud));
+   collision.hidden=!conflict;saveBtn.disabled=conflict;
+   if(conflict){serverText.textContent=cloud.answer_text||'(빈 답안)';note('답안이 다릅니다. 아래에서 선택하기 전에는 서버에 덮어쓰지 않습니다.','error');return;}
+   if(cloud&&draft.value===cloud.answer_text){note('서버에 저장된 답안입니다 · 다른 기기에서도 확인할 수 있습니다.','success');return;}
+   note(localOK?'이 기기에 임시 저장됨 · 답안 저장을 누르면 다른 기기와 동기화됩니다.':'임시 저장 실패 · 답안을 복사하거나 서버에 저장해 주세요.',localOK?'muted':'error');
+  }
+  function adopt(row){cloud=row;draft.value=row.answer_text;persist();persistBase(row);showState();}
+  async function readCloud(){
+   return check(await db.from('written_answers').select(columns).eq('user_id',uid).eq('lesson_id',lid).maybeSingle());
+  }
+  async function refreshCloud(){
+   if(running)return;
+   setBusy(true);note('서버 답안 확인 중…');
+   try{
+    const row=await readCloud();if(!s.contains(panel))return;
+    cloud=row;ready=true;
+    // Clean local copies may follow a newer server copy; unsynced drafts are never discarded.
+    if(row&&(local===null||draft.value===row.answer_text||!hasLocalChanges()))adopt(row);
+    else if(!row)persistBase(null);
+   }catch(e){ready=false;note('서버 답안 확인 실패 · '+(e.message||'연결 오류')+' · 기존 입력 내용은 유지됩니다.','error');}
+   finally{setBusy(false);if(ready)showState();}
+  }
+  async function saveToCloud(force=false){
+   if(running||!ready||busy||pendingSave||(conflict&&force!==true))return;
+   persist();
+   if(cloud&&draft.value===cloud.answer_text){persistBase(cloud);showState();return;}
+   const value=draft.value, expected=cloud;setBusy(true);busy=true;note('서버에 답안 저장 중…');
+   try{
+    let saved;
+    if(expected){
+     // Compare-and-set: write only if the revision AND text seen by this device still match.
+     const rev=Number(expected.revision);
+     if(!Number.isSafeInteger(rev)||rev<1)throw new Error('답안 버전을 확인할 수 없습니다.');
+     saved=check(await db.from('written_answers').update({answer_text:value,revision:rev+1,updated_at:new Date().toISOString()})
+      .eq('user_id',uid).eq('lesson_id',lid).eq('revision',expected.revision).eq('answer_text',expected.answer_text).select(columns).maybeSingle());
+    }else{
+     const result=await db.from('written_answers').insert({user_id:uid,lesson_id:lid,answer_text:value}).select(columns).maybeSingle();
+     if(result.error?.code==='23505')saved=null;else saved=check(result);
+    }
+    if(saved){cloud=saved;persistBase(saved);note('서버 저장 완료 · 다른 기기에서도 확인할 수 있습니다.','success');}
+    else{cloud=await readCloud();ready=true;if(cloud&&cloud.answer_text===value){persistBase(cloud);}
+      else {base=null;try{localStorage.removeItem(metaKey);}catch(e){}note('다른 기기에서 답안이 변경되었습니다. 확인 후 다시 저장해 주세요.','error');}}
+   }catch(e){ready=false;note('서버 저장 실패 · '+(e.message||'연결 오류')+' · 서버 답안을 다시 확인한 뒤 저장해 주세요.','error');}
+   finally{busy=false;setBusy(false);if(ready)showState();}
+  }
+  refreshCloud();
   const model=el('details','',panel);el('summary','예시 답안 확인',model);el('p',d['예시 답안'],model);
   el('h3','자기점검',model);
   const checklist=el('div','',model);checklist.className='checklist';
